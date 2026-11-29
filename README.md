@@ -27,7 +27,7 @@
     <td>
       <img
         align="left"
-        src="https://github-readme-stats.vercel.app/api?username=babxd&theme=dark&hide_border=false&include_all_commits=true"
+        src="https://github-readme-stats.vercel.app/api?username=babxdr&theme=dark&hide_border=false&include_all_commits=true"
         alt="Github Stats"
       />
     
