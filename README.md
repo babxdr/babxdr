@@ -14,11 +14,8 @@
     <a href="https://linkedin.com/in/SEU-USUARIO" target="_blank">
       <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
     </a>
-    <a href="mailto:seu-email@dominio.com">
+    <a href="mailto:nickjpter@gmail.com">
       <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-    </a>
-    <a href="https://seu-portfolio.com" target="_blank">
-      <img src="https://img.shields.io/badge/Portfólio-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfólio" />
     </a>
   </p>
 
